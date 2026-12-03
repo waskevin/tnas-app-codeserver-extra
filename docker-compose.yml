@@ -1,0 +1,14 @@
+services:
+  codeserver-extra-tnas:
+    image: ghcr.io/linuxserver/code-server:4.140.0
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "35563:8443"
+    volumes:
+      - ./config:/config
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Asia/Shanghai
+      - PASSWORD=GENERATE_AT_DEPLOYMENT
