@@ -11,3 +11,5 @@ code-server provides VS Code in a browser. This repository contains offline Terr
 - Persistent configuration and workspace: `./config:/config`
 
 Set a strong `PASSWORD` at deployment time. The repository deliberately contains no credential.
+- Feedback: please open a GitHub Issue with the app version, architecture, logs, and reproduction steps.
+- Package version: `1.0.2`
